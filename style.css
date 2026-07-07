@@ -1,0 +1,291 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Hero com gradiente */
+.hero-gradient {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Efeito hover nos cards */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  background-color: #1e293b;
+  padding: 1.5rem;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Página sobre - texto detalhado */
+.about-page .detailed .about-text {
+  font-size: 1.1rem;
+  color: #101010;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: justify;
+}
+
+/* Métodos de ensino */
+.teaching-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cada método */
+.method {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.method:hover {
+  transform: translateY(-5px);
+}
+
+/* Ícone do método */
+.method i {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+/* Página de projetos - subtítulo */
+.projects-page .subtitle {
+  font-size: 1.5rem;
+  color: #94a3b8;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 400;
+}
+
+/* Botões de filtro */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+/* Grid de projetos expandido */
+.projects-grid.expanded {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Categoria do projeto */
+.project-card .category {
+  display: inline-block;
+  background-color: #334155;
+  color: #38bdf8;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Links do projeto */
+.project-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Botões dos links do projeto */
+.project-links .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Link específico do GitHub */
+.project-links .github {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+}
+
+.project-links .github:hover {
+  background-color: #334155;
+  color: #38bdf8;
+}
+
+/* Página de contato - alertas */
+.contact-page .alert {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Alerta de sucesso */
+.contact-page .alert.success {
+  background-color: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  color: #4ade80;
+}
+
+/* Alerta de erro */
+.contact-page .alert.error {
+  background-color: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #f87171;
+}
+
+/* Container de contato expandido */
+.contact-container.expanded {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: #000000;
+  border-radius: 16px;
+}
+
+/* Página do blog - subtítulo */
+.blog-page .subtitle {
+  font-size: 1.5rem;
+  color: #94a3b8;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-weight: 400;
+}
+
+/* Posts do blog expandidos */
+.blog-posts.expanded {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Container de habilidades */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Nível da habilidade (barra de progresso) */
+.skill-level {
+  width: 100%;
+  height: 8px;
+  background-color: #334155;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+/* Preenchimento da barra de progresso */
+.skill-level span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  border-radius: 4px;
+  transition: width 0.8s ease;
+}
+
+/* Lista de responsabilidades */
+.responsibilities {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+/* Cada item de responsabilidade */
+.responsibilities li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.6rem;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.responsibilities li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #38bdf8;
+}
+
+/* Instituição de ensino/experiência */
+.institution {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 0.25rem;
+}
+
+/* Período (datas) */
+.period {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  font-style: italic;
+  margin-bottom: 0.75rem;
+}
+
+/* Detalhes adicionais */
+.details {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+/* Garante que o texto digitado pelo usuário fique preto */
+input[type="text"], 
+input[type="email"], 
+textarea {
+    color: #000000 !important; /* Força a cor preta no texto */
+    background-color: #ffffff; /* Garante um fundo branco para dar contraste */
+}
+
+/* Garante que o texto de exemplo (Placeholder) também mude, caso o problema seja ele */
+input::placeholder, 
+textarea::placeholder {
+    color: #333333 !important; /* Um cinza bem escuro quase preto para o placeholder */
+    opacity: 1; /* Garante que o navegador não mude a opacidade */
+}
